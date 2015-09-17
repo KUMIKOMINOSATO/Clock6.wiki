@@ -6,7 +6,12 @@ Reason of this project was caused as some of MCU was not written with right imag
 CPU: AT89C2051 (2KB Flash)<BR>
 Clock: 12MHz (XTAL)
 
+# Hardware Spec (DELTA)
+AKIT112<BR>
+SHE879<BR>
+
 # Reference
 [AITENDO AKIT-112](http://www.aitendo.com/product/4075)<BR>
-[AKIT-112 SCHEMATIC](http://aitendo3.sakura.ne.jp/aitendo_data/product_img/aitendo-kit/AKIT/112/AKIT-112_sch.pdf)
+[AKIT-112 SCHEMATIC](http://aitendo3.sakura.ne.jp/aitendo_data/product_img/aitendo-kit/AKIT/112/AKIT-112_sch.pdf)<BR>
+[Alibaba SHE-879](http://www.aliexpress.com/item//2055302133.html?aff_platform=aaf&sk=RN7QNnUzb%3A&cpt=1442481021471&aff_trace_key=4b30586cfb97446b935911f6eade614b-1442481021471-02555-RN7QNnUzb)
 

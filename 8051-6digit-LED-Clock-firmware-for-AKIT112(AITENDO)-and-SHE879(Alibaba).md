@@ -8,7 +8,11 @@ Clock: 12MHz (XTAL)
 
 # Hardware Spec (DELTA)
 AKIT112<BR>
+ LED selector Port3. B5 B4:B3 B2:B1 B0<BR>
+ Segment assignment<BR>
 SHE879<BR>
+ LED selector Port3. B0 B1:B2 B3:B4 B5<BR>
+ Segment assignment<BR>
 
 # Reference
 [AITENDO AKIT-112](http://www.aitendo.com/product/4075)<BR>

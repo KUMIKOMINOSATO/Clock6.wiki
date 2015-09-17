@@ -7,6 +7,7 @@ CPU: AT89C2051 (2KB Flash)<BR>
 Clock: 12MHz (XTAL)
 
 # Hardware Spec (DELTA)
+[LED Pin Assignment](https://ja.wikipedia.org/wiki/7%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4#/media/File:7_segment_display_labeled.svg)
 AKIT112<BR>
  LED selector Port3. B5 B4:B3 B2:B1 B0<BR>
  Segment assignment<BR>

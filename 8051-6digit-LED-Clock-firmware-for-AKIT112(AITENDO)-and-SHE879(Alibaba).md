@@ -28,7 +28,7 @@ Timer0 process is accurate with hardware base and just counting right timer logi
 Timer1 process is not accurate but pickup accurate timer counter by Timer0 for counting accurate accumulative timer.<BR>
 
 ## optimize
-Timer1 2.5ms(16bit) LED_SCAN (dynamic illuminate)<BR>
+* Timer1 2.5ms(16bit) LED_SCAN (dynamic illuminate)<BR>
 Timer1 process is handling 6LED segment data output with sequentially.<BR>
-Timer0 25ms(16bit) Tick base for clock logic High Priority<BR>
+* Timer0 25ms(16bit) Tick base for clock logic High Priority<BR>
 Timer0 process is handling accurate timing for clock logic with peek Timer0 value as passing time for compensate next timing.<BR>

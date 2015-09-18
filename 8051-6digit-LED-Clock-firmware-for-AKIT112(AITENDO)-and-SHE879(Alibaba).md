@@ -22,7 +22,9 @@ SHE879<BR>
 
 # Software Branch
 ## main
-Timer1 2.5ms(16bit) Timer0 250us(8bit)<BR>
+Timer0 250us(8bit)<BR>
 Timer0 process is accurate with hardware base and just counting right timer logic only<BR>
+Timer1 2.5ms(16bit)<BR>
 Timer1 process is not accurate but pickup accurate timer counter by Timer0 for counting accurate accumulative timer.
 ## optimize
+Timer1 2.5ms(16bit) LED_SCAN (dynamic illuminate)<BR>

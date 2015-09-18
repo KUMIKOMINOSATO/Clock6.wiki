@@ -26,9 +26,12 @@ SHE879<BR>
 Timer0 process is accurate with hardware base and just counting right timer logic only<BR>
 * Timer1 2.5ms(16bit) High Priority<BR>
 Timer1 process is not accurate but pickup accurate timer counter by Timer0 for counting accurate accumulative timer.<BR>
+* Main logic has been performed as running due to short interval interrupt.
 
 ## optimize
 * Timer1 2.5ms(16bit) LED_SCAN (dynamic illuminate)<BR>
 Timer1 process is handling 6LED segment data output with sequentially.<BR>
 * Timer0 25ms(16bit) Tick base for clock logic High Priority<BR>
 Timer0 process is handling accurate timing for clock logic with peek Timer0 value as passing time for compensate next timing.<BR>
+* Main logic has been performed idle and wake up with Timer0 for clock logic start
+

@@ -13,7 +13,7 @@ AKIT112<BR>
  Segment assignment Port1 B6(G),B5(F),B4(E),B3(D),B2(C),B1(B),B0(A)<BR>
 SHE879<BR>
  LED selector Port3. B0 B1:B2 B3:B4 B5<BR>
- Segment assignment<BR>
+ Segment assignment Port1 B6(C),B5(E),B4(D),B3(G),B2(F),B1(B),B0(A)<BR>
 
 # Reference
 [AITENDO AKIT-112](http://www.aitendo.com/product/4075)<BR>
